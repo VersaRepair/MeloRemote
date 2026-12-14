@@ -65,3 +65,6 @@ xcodebuild \
   test
 ```
 
+## Support Development
+
+If you find this project useful and would like to support continued independent development, you can [buy me a coffee](https://buymeacoffee.com/endlessdev). Support is entirely optional.
