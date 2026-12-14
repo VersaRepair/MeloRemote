@@ -50,3 +50,7 @@ Never commit the keystore or signing secrets. The Play upload artifact is genera
 - Upload an internal-testing AAB first, resolve the automated pre-launch report, then promote through closed testing to production.
 
 Google Play materials are under `play/`: the 512 px listing icon, 1024 × 500 feature graphic, five phone screenshots, store listing copy, privacy-policy update, release-readiness notes, and release notes. The upload keystore and signing secrets remain intentionally outside the repository.
+
+## Support Development
+
+If you find this project useful and would like to support continued independent development, you can [buy me a coffee](https://buymeacoffee.com/endlessdev). Support is entirely optional.
